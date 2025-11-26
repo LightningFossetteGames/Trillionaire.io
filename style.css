@@ -1,0 +1,90 @@
+body {
+  font-family: 'Fredoka One', cursive;
+  background: white;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  color: black;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+#networth {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.shop {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin: 0 20px;
+}
+
+.item {
+  background: #00b4ff;
+  border-radius: 12px;
+  border: 2px solid #000;
+  padding: 10px;
+  transition: transform .2s;
+}
+
+.item img {
+  width: 80px;
+  height: 80px;
+}
+
+.item:hover {
+  transform: scale(1.04);
+}
+
+.item button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.item button:hover:not(:disabled) {
+  background: #444;
+  transform: scale(1.05);
+}
+
+.item button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+#receipt {
+  margin-top: 25px;
+  padding: 12px 20px;
+  background: #2ecc71;
+  border: none;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#summary {
+  margin-top: 20px;
+  font-size: 1.3rem;
+  white-space: pre-line;
+}
+
+/* New CSS for attribution */
+#footer-attribution {
+    position: fixed; /* Keeps it in view even when scrolling */
+    bottom: 10px;
+    right: 15px;
+    font-size: 0.8rem;
+    color: #666; 
+    z-index: 1000;
+}
